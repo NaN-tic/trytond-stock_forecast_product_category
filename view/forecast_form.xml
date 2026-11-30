@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<data>
+    <xpath expr="/form/label[@name='warehouse']" position="before">
+        <label name="name"/>
+        <field name="name" colspan="3"/>
+    </xpath>
+</data>

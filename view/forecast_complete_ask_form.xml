@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<data>
+    <xpath expr="/form/field[@name='products']" position="before">
+        <group id="selection_flags" col="6" colspan="4">
+            <label name="all_products"/>
+            <field name="all_products"/>
+            <label name="all_categories"/>
+            <field name="all_categories"/>
+            <label name="all_suppliers"/>
+            <field name="all_suppliers"/>
+        </group>
+        <field name="categories" colspan="4"/>
+        <field name="suppliers" colspan="4"/>
+    </xpath>
+</data>

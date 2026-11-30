@@ -1,0 +1,34 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:stock.forecast,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:stock.forecast.complete.ask,all_products:"
+msgid "All Products"
+msgstr "Todos los productos"
+
+msgctxt "field:stock.forecast.complete.ask,all_categories:"
+msgid "All Categories"
+msgstr "Todas las categorías"
+
+msgctxt "field:stock.forecast.complete.ask,categories:"
+msgid "Product Categories"
+msgstr "Categorías de productos"
+
+msgctxt "field:stock.forecast.complete.ask,all_suppliers:"
+msgid "All Suppliers"
+msgstr "Todos los proveedores"
+
+msgctxt "help:stock.forecast.complete.ask,all_suppliers:"
+msgid "Include all active products with at least one product supplier. Products without a supplier are excluded."
+msgstr "Incluye todos los productos activos que tengan al menos un proveedor asociado. Los productos sin proveedor quedan excluidos."
+
+msgctxt "field:stock.forecast.complete.ask,suppliers:"
+msgid "Suppliers"
+msgstr "Proveedores"
+
+msgctxt "help:stock.forecast.complete.ask,suppliers:"
+msgid "Only the first supplier of each product is considered."
+msgstr "Solo se tiene en cuenta el primer proveedor de cada producto."

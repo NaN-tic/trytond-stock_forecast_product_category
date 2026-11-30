@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nantic-stock-forecast-product-category"
+version = "8.0.0"
+description = "Complete Tryton stock forecasts by product category"
+requires-python = ">=3.10"
+dependencies = ["trytond-purchase>=8.0,<8.1", "trytond-stock-forecast>=8.0,<8.1"]
+
+[project.entry-points."trytond.modules"]
+stock_forecast_product_category = "trytond.modules.stock_forecast_product_category"
+
+[tool.setuptools]
+packages = ["trytond.modules.stock_forecast_product_category"]
+package-dir = {"trytond.modules.stock_forecast_product_category" = "."}
+
+[tool.setuptools.package-data]
+"*" = ["tryton.cfg", "*.xml", "view/*.xml", "locale/*.po"]

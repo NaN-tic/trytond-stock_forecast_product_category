@@ -1,0 +1,20 @@
+stock_forecast_product_category
+===============================
+
+Name stock forecasts and complete them by product, category or primary supplier.
+
+Installing
+----------
+
+Install this package in the Tryton 8.0 environment and activate the
+stock_forecast_product_category module in the database.
+
+License
+-------
+
+See LICENSE
+
+Copyright
+---------
+
+See COPYRIGHT
